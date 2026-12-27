@@ -1,0 +1,6 @@
+Total Contacts = COUNT ( fact_contacts[subscribed] )
+Subscriptions = SUM ( fact_contacts[subscribed] )
+Subscription rate % = DIVIDE ( [Subscriptions], [Total Contacts] )
+Overall Rate % = CALCULATE ( [Subscription rate %], ALL ( fact_contacts ) )
+Gap vs Overall = [Subscription rate %] - CALCULATE ( [Subscription rate %], ALLSELECTED () )
+Average Age = AVERAGE ( fact_contacts[age] )

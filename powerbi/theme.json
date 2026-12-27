@@ -1,0 +1,13 @@
+{
+  "name": "Marketing Campaign Response Analysis",
+  "dataColors": [
+    "#3d5a80",
+    "#2a9d6f",
+    "#1d3557",
+    "#e3a43b",
+    "#8d99ae"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1d3557",
+  "tableAccent": "#1d3557"
+}
